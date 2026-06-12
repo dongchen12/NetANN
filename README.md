@@ -4,7 +4,7 @@
  * @LastEditors: Do not edit
  * @LastEditTime: 2024-11-20 11:44:14
 -->
-# Source codes for NetANN: Fast-Path ANNS for Vectors Stored in Storage-Disaggregated Systems
+# Source codes for Axon: CPU-Bypass Near-Storage Vector Search with FPGA SmartNICs for Storage-Disaggregated Systems
 It is the first latency-oriented ANNS system dedicated to vectors stored in modern storage-disaggregated systems.
 
 
